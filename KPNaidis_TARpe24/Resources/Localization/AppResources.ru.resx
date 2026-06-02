@@ -168,4 +168,16 @@
   <data name="ParmigianoLongDesc" xml:space="preserve">
     <value>Пармезан (итальянское название: Parmigiano Reggiano, произносится [parmiˈdʒaːno redˈdʒaːno]) — итальянский твердый зернистый сыр, производимый из коровьего молока и выдерживаемый не менее 12 месяцев. Это сыр типа «грана», наряду с Грана Падано, историческим Граноне Лодиджано [it] и другими.</value>
   </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Исследовать</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Избранное</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="AddFavorite" xml:space="preserve">
+    <value>Добавить в избранное</value>
+  </data>
 </root>

@@ -7,6 +7,8 @@ namespace KPNaidis_TARpe24
 {
     public partial class App : Application
     {
+        public static DatabaseService Database { get; } = new DatabaseService();
+
         public App()
         {
 

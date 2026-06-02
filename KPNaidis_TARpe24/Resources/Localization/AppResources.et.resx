@@ -170,4 +170,16 @@
   <data name="ParmigianoLongDesc" xml:space="preserve">
     <value>Parmesan (itaalia keeles Parmigiano Reggiano, hääldatakse [parmiˈdʒaːno redˈdʒaːno]) on Itaalia kõva, teraline juust, mis on valmistatud lehmapiimast ja laagerdunud vähemalt 12 kuud. See on grana-tüüpi juust, nagu ka Grana Padano, ajalooline Granone Lodigiano [it] ja teised.</value>
   </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Avasta</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Minu lemmikud</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Seaded</value>
+  </data>
+  <data name="AddFavorite" xml:space="preserve">
+    <value>Lisa lemmikutesse</value>
+  </data>
 </root>

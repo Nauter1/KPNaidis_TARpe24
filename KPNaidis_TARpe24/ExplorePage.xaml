@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KPNaidis_TARpe24.ExplorePage"
+             Title="ExplorePage">
+    <Grid
+        Padding="1"
+        ColumnDefinitions="*,80">
+
+            <!-- Carousel -->
+            <VerticalStackLayout Grid.Column="0">
+
+                <CarouselView
+                x:Name="PlacesCarousel"
+                ItemsSource="{Binding Places}"
+                IndicatorView="indicator">
+
+                    <CarouselView.ItemTemplate>
+                        <DataTemplate>
+
+                            <Frame
+                            Margin="10"
+                            CornerRadius="15"
+                            HasShadow="True">
+
+                                <VerticalStackLayout>
+
+
+
+                                    <Label
+                                    Margin="10,10,10,0"
+                                    FontAttributes="Bold"
+                                    FontSize="22"
+                                    HorizontalOptions="Center"
+                                    Text="{Binding Name}" />
+
+                                    <Label
+                                    Margin="10"
+                                    FontSize="14"
+                                    HorizontalOptions="Center"
+                                    Text="{Binding Description}"
+                                    LineBreakMode="TailTruncation"
+                                    MaxLines="2" />
+
+                                    <Button
+                                    Margin="10"
+                                    Text="Lisa lemmikutesse"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}},
+                                                      Path=BindingContext.AddFavoriteCommand}"
+                                    CommandParameter="{Binding .}" />
+
+                                <Image
+                                    HeightRequest="250"
+                                    Aspect="AspectFill"
+                                    Source="{Binding ImagePath}" />
+
+                            </VerticalStackLayout>
+
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}},
+                                                      Path=BindingContext.ShowDetailsCommand}"
+                                    CommandParameter="{Binding .}" />
+                                </Frame.GestureRecognizers>
+
+                            </Frame>
+
+                        </DataTemplate>
+                    </CarouselView.ItemTemplate>
+
+                </CarouselView>
+
+                <IndicatorView
+                x:Name="indicator"
+                Margin="0,10"
+                HorizontalOptions="Center"
+                IndicatorColor="Gray"
+                SelectedIndicatorColor="DodgerBlue" />
+
+            </VerticalStackLayout>
+
+            <!-- Emoji menu -->
+            <CollectionView
+            Grid.Column="1"
+            ItemsSource="{Binding Categories}"
+            VerticalOptions="Center">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+
+                        <Button
+                        Margin="0,5"
+                        FontSize="28"
+                        Text="{Binding Emoji}"
+                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}},
+                                          Path=BindingContext.SelectCategoryCommand}"
+                        CommandParameter="{Binding CategoryKey}" />
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </Grid>
+
+</ContentPage>
